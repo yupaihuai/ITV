@@ -1,6 +1,6 @@
 #EXTM3U
-# Generated: 2026-12-20T23:21:31.219703
-# Total channels: 1211
+# Generated: 2026-12-22T02:19:17.289150
+# Total channels: 1212
 
 # ----- 📺央视频道 (46个频道) -----
 #EXTINF:-1 group-title="📺央视频道",CCTV-1
@@ -40,6 +40,8 @@ http://74.91.26.218:82/live/cctv9hd.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-10
 http://173.208.212.130:8181/720p/cctv10.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-11
+http://cdn5.163189.xyz/163189/cctv11
+#EXTINF:-1 group-title="📺央视频道",CCTV-11
 http://173.208.212.130:8181/720p/cctv11.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-12
 http://cdn5.163189.xyz/163189/cctv12
@@ -58,7 +60,7 @@ http://cdn5.163189.xyz/163189/cctv16
 #EXTINF:-1 group-title="📺央视频道",CCTV-16
 https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
 #EXTINF:-1 group-title="📺央视频道",CCTV-16
-https://php.jdshipin.com/TVOD/iptv.php?id=cctv16
+https://cdn.qd.je/163189.php?id=cctv16
 #EXTINF:-1 group-title="📺央视频道",CCTV-17
 http://122.246.151.89:7777/udp/233.50.200.113:5140$浙江电信11
 #EXTINF:-1 group-title="📺央视频道",CCTV-17
@@ -78,6 +80,8 @@ https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 group-title="📺央视频道",CGTN
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
 #EXTINF:-1 group-title="📺央视频道",第一剧场
+http://118.79.113.114:6000/rtp/226.0.2.227:9728$山西联通11
+#EXTINF:-1 group-title="📺央视频道",第一剧场
 http://118.79.113.114:6000/rtp/226.0.2.221:9680$山西联通11
 #EXTINF:-1 group-title="📺央视频道",第一剧场
 http://118.79.114.19:6000/rtp/226.0.2.221:9680$山西联通31
@@ -86,7 +90,11 @@ http://118.79.113.114:6000/rtp/226.0.2.224:9704$山西联通11
 #EXTINF:-1 group-title="📺央视频道",风云音乐
 http://118.79.114.19:6000/rtp/226.0.2.220:9672$山西联通31
 #EXTINF:-1 group-title="📺央视频道",兵器科技
+http://183.184.46.165:8001/rtp/226.0.2.223:9696$山西联通21
+#EXTINF:-1 group-title="📺央视频道",兵器科技
 http://118.79.113.114:6000/rtp/226.0.2.223:9696$山西联通11
+#EXTINF:-1 group-title="📺央视频道",风云足球
+http://183.184.46.165:8001/rtp/226.0.2.225:9712$山西联通21
 #EXTINF:-1 group-title="📺央视频道",风云足球
 http://118.79.113.114:6000/rtp/226.0.2.225:9712$山西联通11
 #EXTINF:-1 group-title="📺央视频道",CCTV-高尔夫·网球
@@ -130,6 +138,8 @@ http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8V
 #EXTINF:-1 group-title="📺央视频道",CGTN纪录
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 group-title="📺央视频道",CGTN纪录
+https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CGTN纪录
 https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
 #EXTINF:-1 group-title="📺央视频道",CGTN英语
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
@@ -139,8 +149,6 @@ https://0472.org/hls/cgtn.m3u8
 https://0472.org/hls/cgtnx.m3u8
 #EXTINF:-1 group-title="📺央视频道",CGTN西语
 https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
-#EXTINF:-1 group-title="📺央视频道",CGTN西语
-http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #EXTINF:-1 group-title="📺央视频道",CGTN阿语
 https://0472.org/hls/cgtna.m3u8
 #EXTINF:-1 group-title="📺央视频道",CGTN阿语
@@ -164,9 +172,13 @@ http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 #EXTINF:-1 group-title="📡卫视频道",辽宁卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708828.m3u8
 #EXTINF:-1 group-title="📡卫视频道",吉林卫视
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8
+#EXTINF:-1 group-title="📡卫视频道",吉林卫视
 http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="📡卫视频道",吉林卫视
 http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📡卫视频道",黑龙江卫视
+https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/chunks.m3u8
 #EXTINF:-1 group-title="📡卫视频道",黑龙江卫视
 http://36.110.54.118:866/hls/25/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",黑龙江卫视
@@ -183,8 +195,6 @@ http://45.192.97.170:8880/play/10116.m3u8
 http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 group-title="📡卫视频道",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 group-title="📡卫视频道",浙江卫视
-http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
 #EXTINF:-1 group-title="📡卫视频道",安徽卫视
 http://192.151.150.154/live/ahwshd.m3u8
 #EXTINF:-1 group-title="📡卫视频道",东南卫视
@@ -284,11 +294,13 @@ http://110.185.237.164:8888/hls/30/index.m3u8
 #EXTINF:-1 group-title="📡卫视频道",凤凰卫视资讯台
 https://cdn6.cc.cd/163189/fhzx
 #EXTINF:-1 group-title="📡卫视频道",翡翠台
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+#EXTINF:-1 group-title="📡卫视频道",翡翠台
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
+#EXTINF:-1 group-title="📡卫视频道",翡翠台
 http://r.jdshipin.com/GeWKr
 #EXTINF:-1 group-title="📡卫视频道",翡翠台
 http://php.jdshipin.com/TVOD/iptv.php?id=fct
-#EXTINF:-1 group-title="📡卫视频道",翡翠台
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 #EXTINF:-1 group-title="📡卫视频道",明珠台
 https://cdn6.cc.cd/163189/mzt
 #EXTINF:-1 group-title="📡卫视频道",Anhui TV
@@ -308,11 +320,13 @@ http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0
 
 # ----- ☘️上海频道 (16个频道) -----
 #EXTINF:-1 group-title="☘️上海频道",新闻综合
-https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
-#EXTINF:-1 group-title="☘️上海频道",新闻综合
 http://110.40.170.5:8890/diai/live_iptv.php?id=53&token=sfjfd78tfk
+#EXTINF:-1 group-title="☘️上海频道",新闻综合
+https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
 #EXTINF:-1 group-title="☘️上海频道",上海第一财经
 https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
+#EXTINF:-1 group-title="☘️上海频道",生活时尚
+http://183.184.46.165:8001/rtp/226.0.2.84:8584$山西联通21
 #EXTINF:-1 group-title="☘️上海频道",生活时尚
 http://118.79.114.19:6000/rtp/226.0.2.84:8584$山西联通31
 #EXTINF:-1 group-title="☘️上海频道",都市剧场
@@ -526,9 +540,11 @@ http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",浙江经视
 https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",浙江国际
-http://ali-xwl.cztv.com/live/channel10720Plxw.m3u8
-#EXTINF:-1 group-title="☘️浙江频道",浙江国际
 http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江国际
+https://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",浙江国际
+http://ali-xwl.cztv.com/live/channel10720Plxw.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",浙江国际
 https://ali-xwl.cztv.com/live/channel101080Pnew.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",浙江数码时代
@@ -597,8 +613,6 @@ http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
 http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",上虞新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
-#EXTINF:-1 group-title="☘️浙江频道",上虞新闻综合
-http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
 #EXTINF:-1 group-title="☘️浙江频道",上虞文化影院
 http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",上虞文化影院
@@ -618,17 +632,15 @@ http://42483.hlsplay.aodianyun.com/tv_radio_42483/tv_channel_1361.m3u8?auth_key=
 #EXTINF:-1 group-title="☘️浙江频道",新昌生活
 http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",萧山新闻综合
-https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
-#EXTINF:-1 group-title="☘️浙江频道",萧山新闻综合
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",萧山新闻综合
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",萧山新闻综合
 http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",萧山生活
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed?
 #EXTINF:-1 group-title="☘️浙江频道",萧山生活
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
-#EXTINF:-1 group-title="☘️浙江频道",萧山生活
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
 #EXTINF:-1 group-title="☘️浙江频道",萧山生活
 http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",余杭综合
@@ -640,9 +652,11 @@ http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",余杭未来E
 http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
 #EXTINF:-1 group-title="☘️浙江频道",象山综合
-http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
-#EXTINF:-1 group-title="☘️浙江频道",象山综合
 http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 group-title="☘️浙江频道",象山综合
+http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",余姚综合
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed
 #EXTINF:-1 group-title="☘️浙江频道",余姚综合
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
 #EXTINF:-1 group-title="☘️浙江频道",余姚综合
@@ -676,9 +690,9 @@ https://hls.quklive.com/live/play-sh-21.quklive.com/1735612228127376.m3u8?auth_k
 #EXTINF:-1 group-title="☘️浙江频道",文成新闻综合
 http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",文成综合
-http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?
-#EXTINF:-1 group-title="☘️浙江频道",文成综合
 http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed
+#EXTINF:-1 group-title="☘️浙江频道",文成综合
+http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?
 #EXTINF:-1 group-title="☘️浙江频道",文成综合
 http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?fbl=
 #EXTINF:-1 group-title="☘️浙江频道",海宁新闻综合
@@ -708,6 +722,8 @@ http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed
 #EXTINF:-1 group-title="☘️浙江频道",开化新闻综合
 http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",开化国家公园
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",开化国家公园
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed
 #EXTINF:-1 group-title="☘️浙江频道",开化国家公园
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed
@@ -734,8 +750,6 @@ http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
 #EXTINF:-1 group-title="☘️浙江频道",庆元综合
 http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?
 #EXTINF:-1 group-title="☘️浙江频道",庆元综合
-http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-#EXTINF:-1 group-title="☘️浙江频道",庆元综合
 http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",缙云新闻综合
 http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?fbl=
@@ -744,9 +758,9 @@ http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed&quot;
 #EXTINF:-1 group-title="☘️浙江频道",缙云新闻综合
 http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",缙云综合
-http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed
-#EXTINF:-1 group-title="☘️浙江频道",缙云综合
 http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed"
+#EXTINF:-1 group-title="☘️浙江频道",缙云综合
+http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed
 #EXTINF:-1 group-title="☘️浙江频道",遂昌综合
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
 #EXTINF:-1 group-title="☘️浙江频道",遂昌综合
@@ -757,10 +771,6 @@ http://45.192.97.170:8880/play/6368.m3u8
 http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 group-title="☘️浙江频道",松阳综合
 http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?fbl=
-#EXTINF:-1 group-title="☘️浙江频道",松阳综合
-http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
-#EXTINF:-1 group-title="☘️浙江频道",松阳综合
-http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?
 #EXTINF:-1 group-title="☘️浙江频道",新昌休闲影视 [Not 24/7]
 https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",浙江庆元新闻综合
@@ -785,8 +795,6 @@ http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",上虞新商都
 http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed\r\n
-#EXTINF:-1 group-title="☘️浙江频道",上虞新商都
-http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed?
 #EXTINF:-1 group-title="☘️浙江频道",上虞經濟文化 [Not 24/7]
 https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",上虞综合
@@ -924,6 +932,8 @@ http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",萧山生活频道
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
 #EXTINF:-1 group-title="☘️浙江频道",萧山综合
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+#EXTINF:-1 group-title="☘️浙江频道",萧山综合
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?
 #EXTINF:-1 group-title="☘️浙江频道",萧山综合
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan3/720p.m3u8
@@ -932,17 +942,15 @@ https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",衢江新闻
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed?
 #EXTINF:-1 group-title="☘️浙江频道",衢江新闻综合
-http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
-#EXTINF:-1 group-title="☘️浙江频道",衢江新闻综合
 http://play-sh13.quklive.com/live/1700720505174325.m3u8?auth_key=2027466026-7724b0f948044faa9f0b8d0ecfc275fc-0-dfc23fb7449b475a18a52dc4b796516e
 #EXTINF:-1 group-title="☘️浙江频道",衢江新闻综合
-http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
+http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",象山新闻
 http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed?
 #EXTINF:-1 group-title="☘️浙江频道",象山新闻综合
-http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
-#EXTINF:-1 group-title="☘️浙江频道",象山新闻综合
 http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 group-title="☘️浙江频道",象山新闻综合
+http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",遂昌综合频道
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
 #EXTINF:-1 group-title="☘️浙江频道",青田电视
@@ -970,13 +978,13 @@ http://ls.qingting.fm/live/267.m3u8
 #EXTINF:-1 group-title="☘️安徽频道",六安公共
 http://ls.qingting.fm/live/1794199.m3u8
 #EXTINF:-1 group-title="☘️安徽频道",亳州新闻
-http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
-#EXTINF:-1 group-title="☘️安徽频道",亳州新闻
 http://zbbf2.ahbztv.com/live/416.m3u8
-#EXTINF:-1 group-title="☘️安徽频道",亳州农村
-http://zbbf2.ahbztv.com/live/418.m3u8?zanhd
+#EXTINF:-1 group-title="☘️安徽频道",亳州新闻
+http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
 #EXTINF:-1 group-title="☘️安徽频道",亳州农村
 http://zbbf2.ahbztv.com/live/418.m3u8
+#EXTINF:-1 group-title="☘️安徽频道",亳州农村
+http://zbbf2.ahbztv.com/live/418.m3u8?zanhd
 #EXTINF:-1 group-title="☘️安徽频道",涡阳新闻综合
 http://220.180.124.18:888/live/ch2.m3u8
 #EXTINF:-1 group-title="☘️安徽频道",涡阳新闻综合
@@ -1274,13 +1282,11 @@ https://live.ottiptv.cc/huya/11352898
 #EXTINF:-1 group-title="☘️陕西频道",陕西公共
 http://ls.qingting.fm/live/1222.m3u8
 #EXTINF:-1 group-title="☘️陕西频道",无线新闻台
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+#EXTINF:-1 group-title="☘️陕西频道",无线新闻台
 https://cdn.qd.je/163189.php?id=wxxw
 #EXTINF:-1 group-title="☘️陕西频道",无线新闻台
 https://cdn6.cc.cd/163189/wxxw
-#EXTINF:-1 group-title="☘️陕西频道",无线新闻台
-https://cdn6.cc.cd/163189/wxxwt
-#EXTINF:-1 group-title="☘️陕西频道",无线新闻台
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 #EXTINF:-1 group-title="☘️陕西频道",陕西交通广
 http://45.192.97.170:8880/play/1220.m3u8
 #EXTINF:-1 group-title="☘️陕西频道",陕西农村广
@@ -1306,9 +1312,9 @@ http://play.kankanlive.com/live/1720583434627241.m3u8
 #EXTINF:-1 group-title="☘️甘肃频道",白银综合
 http://play.kankanlive.com/live/1720408089419110.m3u8
 #EXTINF:-1 group-title="☘️甘肃频道",天祝综合
-http://play.kankanlive.com/live/1656487214793905.m3u8
-#EXTINF:-1 group-title="☘️甘肃频道",天祝综合
 http://play.kankanlive.com/live/1656487214793905.flv
+#EXTINF:-1 group-title="☘️甘肃频道",天祝综合
+http://play.kankanlive.com/live/1656487214793905.m3u8
 #EXTINF:-1 group-title="☘️甘肃频道",西峰综合
 http://play.kankanlive.com/live/1683944827526991.m3u8
 #EXTINF:-1 group-title="☘️甘肃频道",Lanzhou Comprehensive News Channel
@@ -1381,8 +1387,6 @@ https://2.fast.hidns.vip/163189/gdzj
 http://167.88.62.43:64013/0.ts
 #EXTINF:-1 group-title="☘️广东频道",广东体育
 https://cdn.qd.je/163189.php?id=gdty
-#EXTINF:-1 group-title="☘️广东频道",广东体育
-http://php.jdshipin.com/TVOD/iptv.php?id=gdty
 #EXTINF:-1 group-title="☘️广东频道",广东新闻
 http://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8
 #EXTINF:-1 group-title="☘️广东频道",广东新闻
@@ -1528,9 +1532,9 @@ http://45.192.97.170:8880/play/1294.m3u8
 
 # ----- ☘️天津频道 (1个频道) -----
 #EXTINF:-1 group-title="☘️天津频道",津南一套
-http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
-#EXTINF:-1 group-title="☘️天津频道",津南一套
 http://play.jinnantv.top/live/JNTV1.m3u8
+#EXTINF:-1 group-title="☘️天津频道",津南一套
+http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
 
 # ----- ☘️河北频道 (30个频道) -----
 #EXTINF:-1 group-title="☘️河北频道",邯郸新闻
@@ -1898,6 +1902,8 @@ http://ls.qingting.fm/live/4972/64k.m3u8
 #EXTINF:-1 group-title="☘️黑龙江频道",黑龙江少儿
 https://ls.qingting.fm/live/4972/64k.m3u8
 #EXTINF:-1 group-title="☘️黑龙江频道",黑龙江新闻法治
+https://satellitepull.cnr.cn/live/wx32hljxwgb/playlist.m3u8
+#EXTINF:-1 group-title="☘️黑龙江频道",黑龙江新闻法治
 http://satellitepull.cnr.cn/live/wx32hljxwgb/playlist.m3u8
 #EXTINF:-1 group-title="☘️黑龙江频道",黑龙江新闻法治
 http://ls.qingting.fm/live/4974/64k.m3u8
@@ -2036,11 +2042,11 @@ https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 #EXTINF:-1 group-title="☘️湖北频道",Yichang Sanxia Travel & Life Channel
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 group-title="☘️湖北频道",武汉一台新闻综合
+https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
+#EXTINF:-1 group-title="☘️湖北频道",武汉一台新闻综合
 http://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=894cfb3bf400ee80f6b4c1a1ed0bd3ab&txTime=760D3C40
 #EXTINF:-1 group-title="☘️湖北频道",武汉一台新闻综合
 http://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
-#EXTINF:-1 group-title="☘️湖北频道",武汉一台新闻综合
-https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
 #EXTINF:-1 group-title="☘️湖北频道",湖北之声
 http://45.192.97.170:8880/play/1370.m3u8
 #EXTINF:-1 group-title="☘️湖北频道",湖北经典音乐广
@@ -2081,6 +2087,8 @@ http://cdn5.163189.xyz/163189/tvbxh
 https://cdn6.cc.cd/163189/wxxwt
 #EXTINF:-1 group-title="🌊港·澳·台",ViuTV
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+#EXTINF:-1 group-title="🌊港·澳·台",ViuTV
+http://cdn5.163189.xyz/163189/viu
 #EXTINF:-1 group-title="🌊港·澳·台",ViuTV
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
 #EXTINF:-1 group-title="🌊港·澳·台",VIUTV
@@ -2162,17 +2170,15 @@ https://cdn3.indevs.in/stream/tvb/mzt/
 #EXTINF:-1 group-title="🌊港·澳·台",TVBPearl
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=mzt
 #EXTINF:-1 group-title="🌊港·澳·台",TVBPearl
-http://php.jdshipin.com:8880/iptv.php?id=mzt
-#EXTINF:-1 group-title="🌊港·澳·台",TVBPearl
-http://cdn5.163189.xyz/163189/mztvtt
-#EXTINF:-1 group-title="🌊港·澳·台",TVBPlus
-http://167.88.62.43:64012/0.ts
+https://cdn.qd.je/163189.php?id=mzt
 #EXTINF:-1 group-title="🌊港·澳·台",TVBPlus
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 #EXTINF:-1 group-title="🌊港·澳·台",TVBPlus
-http://45.192.97.170:8880/play/37302.m3u8
+http://167.88.62.43:64012/0.ts
 #EXTINF:-1 group-title="🌊港·澳·台",TVBPlus
-https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
+http://cdn5.163189.xyz/163189/tvbpvtt
+#EXTINF:-1 group-title="🌊港·澳·台",TVBPlus
+http://45.192.97.170:8880/play/37302.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",TVBS亚洲
 http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",TVBS亚洲
@@ -2182,13 +2188,13 @@ http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",TVBS新闻
 http://45.192.97.170:8880/play/153419.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",TVB星河
+http://tv.cloudcdn.me:80/live.ts?channelId=133057&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="🌊港·澳·台",TVB星河
+http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 group-title="🌊港·澳·台",TVB星河
 https://cdn.qd.je/163189.php?id=tvbxh
 #EXTINF:-1 group-title="🌊港·澳·台",TVB星河
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbxh
-#EXTINF:-1 group-title="🌊港·澳·台",TVB星河
-http://cdn5.163189.xyz/163189/tvbxh
-#EXTINF:-1 group-title="🌊港·澳·台",TVB星河
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=2
 #EXTINF:-1 group-title="🌊港·澳·台",TVB经典台
 https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",Viutv
@@ -2220,17 +2226,19 @@ http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:17:C1:7F&channelId=
 #EXTINF:-1 group-title="🌊港·澳·台",中天娱乐台
 https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",中天新闻台
-http://4gtv.cnlive.club/channel/3824d067/index.m3u8?q=1782639885837
+http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL3p0eHcuZmx2&key=888
 #EXTINF:-1 group-title="🌊港·澳·台",中天新闻台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+#EXTINF:-1 group-title="🌊港·澳·台",中天新闻台
+http://4gtv.cnlive.club/channel/3824d067/index.m3u8?q=1782639885837
 #EXTINF:-1 group-title="🌊港·澳·台",中视新闻
 http://4gtv.cnlive.club/channel/7e6461d6/index.m3u8?q=1782639885837
-#EXTINF:-1 group-title="🌊港·澳·台",中视经典
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=8
 #EXTINF:-1 group-title="🌊港·澳·台",中视经典
 http://167.88.62.43:64008/0.ts
 #EXTINF:-1 group-title="🌊港·澳·台",中视经典
 http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAwOC8wLnRz&key=888
+#EXTINF:-1 group-title="🌊港·澳·台",中视经典
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=8
 #EXTINF:-1 group-title="🌊港·澳·台",中视菁采台
 http://167.88.62.43:64009/0.ts
 #EXTINF:-1 group-title="🌊港·澳·台",中视菁采台
@@ -2240,27 +2248,29 @@ http://45.192.97.170:8880/play/339440.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",八大精彩台
 http://45.192.97.170:8880/play/1329.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",凤凰中文
+https://cdn.qd.je/163189/fhzw
+#EXTINF:-1 group-title="🌊港·澳·台",凤凰中文
+https://cdn.qd.je/163189.php?id=fhzw
+#EXTINF:-1 group-title="🌊港·澳·台",凤凰中文
 https://cdn6.cc.cd/163189/fhzw
 #EXTINF:-1 group-title="🌊港·澳·台",凤凰中文
 http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
-#EXTINF:-1 group-title="🌊港·澳·台",凤凰中文
-https://cdn.qd.je/163189/fhzw
+#EXTINF:-1 group-title="🌊港·澳·台",凤凰资讯
+http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+#EXTINF:-1 group-title="🌊港·澳·台",凤凰资讯
+https://cdn.qd.je/163189/fhzx
 #EXTINF:-1 group-title="🌊港·澳·台",凤凰资讯
 http://r.jdshipin.com/0Rp07
 #EXTINF:-1 group-title="🌊港·澳·台",凤凰资讯
 https://cdn.qd.je/163189.php?id=fhzx
-#EXTINF:-1 group-title="🌊港·澳·台",凤凰资讯
-http://cdn5.163189.xyz/163189/fhzx
-#EXTINF:-1 group-title="🌊港·澳·台",凤凰资讯
-http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 #EXTINF:-1 group-title="🌊港·澳·台",凤凰香港
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 #EXTINF:-1 group-title="🌊港·澳·台",凤凰香港
+http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
+#EXTINF:-1 group-title="🌊港·澳·台",凤凰香港
+http://122.152.202.33/s/81a8a44f/index.m3u8?id=fhhk TVB
+#EXTINF:-1 group-title="🌊港·澳·台",凤凰香港
 http://r.jdshipin.com/yDoTN
-#EXTINF:-1 group-title="🌊港·澳·台",凤凰香港
-https://cdn6.cc.cd/163189/fhhk
-#EXTINF:-1 group-title="🌊港·澳·台",凤凰香港
-http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
 #EXTINF:-1 group-title="🌊港·澳·台",台视新闻台
 http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",大立电视台
@@ -2277,8 +2287,6 @@ https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
 http://45.192.97.170:8880/play/1312.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",民视新闻台
 http://211.72.174.95:8117/0.ts
-#EXTINF:-1 group-title="🌊港·澳·台",民视新闻台
-http://4gtv.cnlive.club/channel/nca14742/index.m3u8?q=1782639885837
 #EXTINF:-1 group-title="🌊港·澳·台",民视新闻台
 http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",民视旅游台
@@ -2336,11 +2344,13 @@ https://8.fast.hidns.vip/163189/lhyp
 #EXTINF:-1 group-title="🌊港·澳·台",龙华洋片
 http://cdn5.163189.xyz/163189/lhyp
 #EXTINF:-1 group-title="🌊港·澳·台",龙华经典
+https://cdn.qd.je/163189.php?id=lhjd
+#EXTINF:-1 group-title="🌊港·澳·台",龙华经典
 https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台",龙华经典
 http://cdn5.163189.xyz/163189/lhjd
 
-# ----- 🧩其他频道 (371个频道) -----
+# ----- 🧩其他频道 (372个频道) -----
 #EXTINF:-1 group-title="🧩其他频道",2021伤感洗脑神曲
 http://45.192.97.170:8880/play/6558.m3u8
 #EXTINF:-1 group-title="🧩其他频道",2021最佳伤感情歌
@@ -2496,9 +2506,9 @@ https://live.ottiptv.cc/huya/26355866
 #EXTINF:-1 group-title="🧩其他频道",与凤行
 http://live.ottiptv.cc/huya/26355866
 #EXTINF:-1 group-title="🧩其他频道",中华小当家
-https://live.metshop.top/huya/11342413
-#EXTINF:-1 group-title="🧩其他频道",中华小当家
 https://live.ottiptv.cc/huya/11342413
+#EXTINF:-1 group-title="🧩其他频道",中华小当家
+https://live.metshop.top/huya/11342413
 #EXTINF:-1 group-title="🧩其他频道",中国之声
 https://ngcdn001.cnr.cn/live/zgzs/index.m3u8
 #EXTINF:-1 group-title="🧩其他频道",临平新闻频道
@@ -2561,8 +2571,6 @@ https://live.ottiptv.cc/huya/30080236
 https://yg.ygbox.de5.net/huya.php?id=11352876
 #EXTINF:-1 group-title="🧩其他频道",周星驰
 https://yg.ygbox.de5.net/huya.php?id=11336587
-#EXTINF:-1 group-title="🧩其他频道",周星驰
-https://yg.ygbox.de5.net/huya.php?id=11342412
 #EXTINF:-1 group-title="🧩其他频道",周星驰电影
 https://live.metshop.top/huya/11342412
 #EXTINF:-1 group-title="🧩其他频道",哆啦A梦
@@ -2572,9 +2580,9 @@ https://live.metshop.top/huya/11601963
 #EXTINF:-1 group-title="🧩其他频道",唐诡之西行
 https://live.ottiptv.cc/huya/26355763
 #EXTINF:-1 group-title="🧩其他频道",喜羊羊与灰太狼
-https://live.metshop.top/huya/23865080
-#EXTINF:-1 group-title="🧩其他频道",喜羊羊与灰太狼
 https://live.ottiptv.cc/huya/23865080
+#EXTINF:-1 group-title="🧩其他频道",喜羊羊与灰太狼
+https://live.metshop.top/huya/23865080
 #EXTINF:-1 group-title="🧩其他频道",固镇新闻频道
 http://www.guzhenm.com:7001/hls/hd-live.m3u8
 #EXTINF:-1 group-title="🧩其他频道",士兵突击
@@ -2614,9 +2622,9 @@ https://live.metshop.top/huya/29465849
 #EXTINF:-1 group-title="🧩其他频道",封神榜
 http://live.ottiptv.cc/huya/20432237
 #EXTINF:-1 group-title="🧩其他频道",射雕英雄传
-https://live.metshop.top/huya/23824164
-#EXTINF:-1 group-title="🧩其他频道",射雕英雄传
 https://live.ottiptv.cc/huya/23824164
+#EXTINF:-1 group-title="🧩其他频道",射雕英雄传
+https://live.metshop.top/huya/23824164
 #EXTINF:-1 group-title="🧩其他频道",少年包青天第一部
 https://live.ottiptv.cc/huya/11352958
 #EXTINF:-1 group-title="🧩其他频道",少年包青天第三部
@@ -2678,9 +2686,9 @@ https://live.ottiptv.cc/huya/11342384
 #EXTINF:-1 group-title="🧩其他频道",新水浒传
 http://live.ottiptv.cc/huya/11342384
 #EXTINF:-1 group-title="🧩其他频道",新白娘子传奇
-http://live.ottiptv.cc/yy/1354490667
-#EXTINF:-1 group-title="🧩其他频道",新白娘子传奇
 https://live.ottiptv.cc/yy/1354490667
+#EXTINF:-1 group-title="🧩其他频道",新白娘子传奇
+http://live.ottiptv.cc/yy/1354490667
 #EXTINF:-1 group-title="🧩其他频道",无心法师
 https://live.metshop.top/huya/30080233
 #EXTINF:-1 group-title="🧩其他频道",旧梦一场
@@ -2688,9 +2696,9 @@ http://45.192.97.170:8880/play/1147.m3u8
 #EXTINF:-1 group-title="🧩其他频道",晚风心里吹
 http://45.192.97.170:8880/play/1161.m3u8
 #EXTINF:-1 group-title="🧩其他频道",末日电影合集
-https://live.metshop.top/yy/1354889019
-#EXTINF:-1 group-title="🧩其他频道",末日电影合集
 https://live.ottiptv.cc/yy/1354889019
+#EXTINF:-1 group-title="🧩其他频道",末日电影合集
+https://live.metshop.top/yy/1354889019
 #EXTINF:-1 group-title="🧩其他频道",李连杰电影
 https://live.metshop.top/huya/11342390
 #EXTINF:-1 group-title="🧩其他频道",林正英
@@ -2970,11 +2978,11 @@ http://45.192.97.170:8880/play/1154.m3u8
 #EXTINF:-1 group-title="🧩其他频道",热门港剧
 http://www.goodiptv.club/douyu/5522351
 #EXTINF:-1 group-title="🧩其他频道",爱情公寓
+https://live.ottiptv.cc/huya/11336726
+#EXTINF:-1 group-title="🧩其他频道",爱情公寓
 http://live.ottiptv.cc/huya/11336726
 #EXTINF:-1 group-title="🧩其他频道",爱情公寓
 https://live.ottiptv.cc/douyu/4105989
-#EXTINF:-1 group-title="🧩其他频道",爱情公寓
-https://live.ottiptv.cc/huya/11336726
 #EXTINF:-1 group-title="🧩其他频道",父母爱情
 https://live.ottiptv.cc/yy/1354926650
 #EXTINF:-1 group-title="🧩其他频道",狂飙
@@ -3037,6 +3045,8 @@ http://118.79.113.114:6000/rtp/226.0.2.218:9656$山西联通11
 http://107.150.60.122/live/dszn.m3u8
 #EXTINF:-1 group-title="🧩其他频道",白日烟火
 http://45.192.97.170:8880/play/1168.m3u8
+#EXTINF:-1 group-title="🧩其他频道",睛彩广场舞
+http://124.235.218.154:8800/rtp/239.37.0.42:5540$吉林电信11
 #EXTINF:-1 group-title="🧩其他频道",知否知否
 https://live.ottiptv.cc/yy/21881901
 #EXTINF:-1 group-title="🧩其他频道",神探狄仁杰第一部
@@ -3134,9 +3144,9 @@ https://live.ottiptv.cc/huya/29465862
 #EXTINF:-1 group-title="🧩其他频道",降央卓玛：这几首歌曲太动听
 http://45.192.97.170:8880/play/6533.m3u8
 #EXTINF:-1 group-title="🧩其他频道",隋唐英雄传
-https://live.ottiptv.cc/yy/1352475619
-#EXTINF:-1 group-title="🧩其他频道",隋唐英雄传
 http://live.ottiptv.cc/yy/1352475619
+#EXTINF:-1 group-title="🧩其他频道",隋唐英雄传
+https://live.ottiptv.cc/yy/1352475619
 #EXTINF:-1 group-title="🧩其他频道",难却
 http://45.192.97.170:8880/play/1146.m3u8
 #EXTINF:-1 group-title="🧩其他频道",雪豹
