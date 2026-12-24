@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 00:24:20",
+  "updated": "2026-12-24 00:30:25",
   "source_lines": 17145,
   "regions": [
     {
@@ -11,8 +11,8 @@
       "cctv": 19,
       "satellite": 35,
       "full_file": "上海-电信-full.m3u",
-      "full_channels": 1220,
-      "full_entries": 1776,
+      "full_channels": 1221,
+      "full_entries": 1780,
       "full_cctv": 21,
       "full_satellite": 48
     },
@@ -25,8 +25,8 @@
       "cctv": 21,
       "satellite": 32,
       "full_file": "云南-电信-full.m3u",
-      "full_channels": 1225,
-      "full_entries": 1611,
+      "full_channels": 1226,
+      "full_entries": 1615,
       "full_cctv": 21,
       "full_satellite": 49
     },
@@ -39,8 +39,8 @@
       "cctv": 17,
       "satellite": 35,
       "full_file": "北京-电信-full.m3u",
-      "full_channels": 1237,
-      "full_entries": 1609,
+      "full_channels": 1238,
+      "full_entries": 1613,
       "full_cctv": 21,
       "full_satellite": 49
     },
@@ -53,8 +53,8 @@
       "cctv": 20,
       "satellite": 35,
       "full_file": "北京-联通-full.m3u",
-      "full_channels": 1240,
-      "full_entries": 1791,
+      "full_channels": 1241,
+      "full_entries": 1795,
       "full_cctv": 21,
       "full_satellite": 49
     },
@@ -67,8 +67,8 @@
       "cctv": 18,
       "satellite": 38,
       "full_file": "四川-电信-full.m3u",
-      "full_channels": 1236,
-      "full_entries": 1618,
+      "full_channels": 1237,
+      "full_entries": 1622,
       "full_cctv": 21,
       "full_satellite": 49
     },
@@ -81,8 +81,8 @@
       "cctv": 18,
       "satellite": 33,
       "full_file": "天津-联通-full.m3u",
-      "full_channels": 1223,
-      "full_entries": 1782,
+      "full_channels": 1224,
+      "full_entries": 1786,
       "full_cctv": 21,
       "full_satellite": 49
     },
@@ -95,8 +95,8 @@
       "cctv": 19,
       "satellite": 26,
       "full_file": "山东-联通-full.m3u",
-      "full_channels": 1220,
-      "full_entries": 1655,
+      "full_channels": 1221,
+      "full_entries": 1659,
       "full_cctv": 21,
       "full_satellite": 49
     },
@@ -109,8 +109,8 @@
       "cctv": 16,
       "satellite": 24,
       "full_file": "山西-联通-full.m3u",
-      "full_channels": 1216,
-      "full_entries": 1731,
+      "full_channels": 1217,
+      "full_entries": 1735,
       "full_cctv": 21,
       "full_satellite": 48
     },
@@ -123,8 +123,8 @@
       "cctv": 19,
       "satellite": 26,
       "full_file": "广东-电信-full.m3u",
-      "full_channels": 1216,
-      "full_entries": 1594,
+      "full_channels": 1217,
+      "full_entries": 1598,
       "full_cctv": 21,
       "full_satellite": 48
     },
@@ -137,8 +137,8 @@
       "cctv": 17,
       "satellite": 26,
       "full_file": "江苏-电信-full.m3u",
-      "full_channels": 1209,
-      "full_entries": 1656,
+      "full_channels": 1210,
+      "full_entries": 1660,
       "full_cctv": 21,
       "full_satellite": 48
     },
@@ -151,8 +151,8 @@
       "cctv": 20,
       "satellite": 35,
       "full_file": "河北-电信-full.m3u",
-      "full_channels": 1226,
-      "full_entries": 1797,
+      "full_channels": 1227,
+      "full_entries": 1801,
       "full_cctv": 21,
       "full_satellite": 51
     },
@@ -165,8 +165,8 @@
       "cctv": 20,
       "satellite": 25,
       "full_file": "河北-联通-full.m3u",
-      "full_channels": 1223,
-      "full_entries": 1673,
+      "full_channels": 1224,
+      "full_entries": 1677,
       "full_cctv": 21,
       "full_satellite": 49
     },
@@ -179,8 +179,8 @@
       "cctv": 17,
       "satellite": 27,
       "full_file": "河南-电信-full.m3u",
-      "full_channels": 1214,
-      "full_entries": 1581,
+      "full_channels": 1215,
+      "full_entries": 1585,
       "full_cctv": 21,
       "full_satellite": 48
     },
@@ -193,8 +193,8 @@
       "cctv": 19,
       "satellite": 35,
       "full_file": "河南-联通-full.m3u",
-      "full_channels": 1221,
-      "full_entries": 1663,
+      "full_channels": 1222,
+      "full_entries": 1667,
       "full_cctv": 21,
       "full_satellite": 49
     },
@@ -207,8 +207,8 @@
       "cctv": 18,
       "satellite": 35,
       "full_file": "海南-电信-full.m3u",
-      "full_channels": 1225,
-      "full_entries": 1598,
+      "full_channels": 1226,
+      "full_entries": 1602,
       "full_cctv": 21,
       "full_satellite": 49
     },
@@ -221,8 +221,8 @@
       "cctv": 19,
       "satellite": 23,
       "full_file": "湖北-电信-full.m3u",
-      "full_channels": 1217,
-      "full_entries": 1701,
+      "full_channels": 1218,
+      "full_entries": 1705,
       "full_cctv": 21,
       "full_satellite": 48
     },
@@ -235,8 +235,8 @@
       "cctv": 19,
       "satellite": 30,
       "full_file": "湖南-电信-full.m3u",
-      "full_channels": 1225,
-      "full_entries": 1754,
+      "full_channels": 1226,
+      "full_entries": 1758,
       "full_cctv": 21,
       "full_satellite": 49
     },
@@ -249,8 +249,8 @@
       "cctv": 19,
       "satellite": 39,
       "full_file": "贵州-电信-full.m3u",
-      "full_channels": 1219,
-      "full_entries": 1609,
+      "full_channels": 1220,
+      "full_entries": 1613,
       "full_cctv": 21,
       "full_satellite": 49
     },
@@ -263,8 +263,8 @@
       "cctv": 17,
       "satellite": 18,
       "full_file": "重庆-联通-full.m3u",
-      "full_channels": 1217,
-      "full_entries": 1568,
+      "full_channels": 1218,
+      "full_entries": 1572,
       "full_cctv": 21,
       "full_satellite": 48
     }
